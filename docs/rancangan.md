@@ -18,7 +18,7 @@
 - `void urutkanNominal(Utang daftar[], int jumlah)`: mengurutkan data berdasarkan `nominal` dari terbesar ke terkecil menggunakan algoritma Bubble Sort.
 - `void cariNama(const Utang daftar[], int jumlah)`: mencari catatan berdasarkan `nama` menggunakan algoritma Linear Search.
 
-## 3. Pseudocode Alur Program
+## 3. Alur Program
 1. Siapkan array `daftar[20]` terisi 5 data awal dan variabel `jumlah = 5`.
 2. Jalankan perulangan menu (`do-while`) hingga pengguna memilih `0` (Keluar).
 3. Validasi input menu serta cek kondisi data kosong sebelum menjalankan fitur tampil, rekap, urutkan, atau cari.
