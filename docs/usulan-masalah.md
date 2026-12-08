@@ -8,7 +8,6 @@ Mahasiswa, anak kos yang sering menalangi kebutuhan teman dan membutuhkan pencat
 
 ## 3. Empathize
 Berdasarkan pengamatan obrolan sehari-hari, pengguna dengan temannya pernah berkomunikasi seperti, 
-
 *"ehh gua punya utang ke lu ga ya? lupa"* 
 *"gatau gua juga lupa"*
 
@@ -20,7 +19,7 @@ Program berbasis terminal bahasa C untuk mencatat utang teman, menampilkan dafta
 ## 5. Batasan
 - Program berjalan di terminal berbasis teks tanpa GUI, basis data, maupun koneksi internet.
 - Fitur data tidak ada penyimpanan file eksternal txt.
-- Hanya diperuntukan untuk simulasi
+- Hanya diperuntukkan untuk simulasi
 
 ## 6. Rencana Data
 - Penyimpanan menggunakan array of struct dengan kapasitas minimal 20 data dan dilengkapi minimal 5 data contoh awal untuk demonstrasi
