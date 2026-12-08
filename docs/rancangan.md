@@ -10,7 +10,7 @@
   - `long nominal`: besar nominal utang.
   - `int status`: `0` = Belum Lunas, `1` = Lunas.
 
-## 2. Daftar Fungsi
+## 2. Daftar Function
 - `void tampilkanMenu(void)`: menampilkan daftar menu utama.
 - `int tambahData(Utang daftar[], int jumlah)`: menambah data baru bila `jumlah < MAKS_DATA` dan mengembalikan jumlah data terbaru.
 - `void tampilkanData(const Utang daftar[], int jumlah)`: menampilkan seluruh catatan yang tersimpan menggunakan perulangan `for`.
